@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOTTRAP Training</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <script src="js/javascript.bundle.js"></script>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark text-light p-3 fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand text-light"> Heros World </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#learn" class="nav-link">What You'ill learn</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#question" class="nav-link">Questions</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#instructors" class="nav-link">Instructors</a>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- SHOWCASE -->
+    <section class="bg-dark text-light text-center text-md-start pb-4 pb-md-0">
+        <div class="container">
+            <div class="d-md-flex align-items-center py-3">
+                <div class="">
+                    <h1>Become a <span class="text-warning">Web developer</span></h1>
+                    <p class="lead py-2">Go from Absolute Begginners to becoming a paid prfessiuonal. Working on real
+                        life project.</p>
+                    <button class="btn btn-primary btn-lg" data-bs-toggle="modal"
+                        data-bs-target="#registerModal">Register Now</button>
+
+                </div>
+                <img src="images/shootmini.png" alt=""
+                    class="img-fluid d-none d-md-block rounded-circle  bg-primary mx-md-5 w-50 p-2">
+            </div>
+        </div>
+
+        </div>
+    </section>
+    <!-- Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="lead"> Fill out this form, and we'll get back to you</p>
+
+
+                    <div class="mb-3">
+                        <label for="firstname" class="form-label">firstname:</label>
+                        <input type="text" class="form-control" id="firstname"
+                            placeholder="Enter Firstname">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="lastname" class="form-label">Lastname:</label>
+                        <input type="text" class="form-control" id="lastname"
+                            placeholder="Enter Lastname">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email:</label>
+                        <input type="text" class="form-control" id="email"
+                            placeholder="Enter Email Address">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone:</label>
+                        <input type="text" class="form-control" id="phone"
+                            placeholder="Enter Phone Number">
+                    </div>
+
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btnbtn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btnbtn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Newsleeeter area-->
+    <section class="bg-primary text-light p-5">
+        <div class="container">
+            <div class="d-md-flex justify-content-between">
+                <h3 class="text-center text-md-start">Sign Up for our Newsletter</h3>
+
+                <div class="input-group news-input">
+                    <input type="text" class="form-control" placeholder="Enter Email" />
+                    <button class="btn btn-dark btn-lg" type="button" id="button-addon2">Send</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Boxes area-->
+    <section class="py-5" id="boxes">
+        <div class="container">
+            <div class="row text-center g-2">
+                <div class="col-md">
+
+                    <div class="card bg-dark text-light">
+                        <div class="card-body">
+                            <div class="h1">
+                                <!--<i class="bi bi-laptop"></i> -->
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <h3 class="card-title">Virtual</h3>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                            <a href="#" class="btn btn-primary">Read more</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md">
+                    <div class="card bg-secondary text-light">
+                        <div class="card-body">
+                            <div class="h1">
+                                <!--  <i class="bi bi-briefcase"></i>  -->
+                                <!--  <i class="bi bi-file-earmark-code"></i>  -->
+                                <i class="fab fa-facebook"></i>
+                            </div>
+                            <h3 class="card-title">Project Based</h3>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                            <a href="#" class="btn btn-primary">Read more</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md">
+                    <div class="card bg-dark text-light">
+                        <div class="card-body">
+                            <div class="h1">
+                                <!-- <i class="bi bi-award"></i> -->
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                            <h3 class="card-title">Certificate</h3>
+                            <p class="card-text">Some quick example text to build on the card title and make to build on
+                                the card title and make
+                                up the bulk
+                                of the card's content.</p>
+                            <a href="#" class="btn btn-primary">Read more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- intro area-->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md">
+                    <img src="images/dev.png" alt="" class="img-fluid">
+                </div>
+
+                <div class="col-md text-center text-md-start">
+                    <h2>Go from zero to Hero</h2>
+                    <p class="lead">Transform your skills from beginner to advanced with our
+                        comprehensive courses designed for all levels.</p>
+                    <p>Whether you're just starting out or looking to deepen your expertise, our
+                        tailored programs provide hands-on learning experiences to help you
+                        succeed. With guidance from industry professionals, you'll build confidence
+                        and master the skills you need to thrive in your career.
+
+                    </p>
+                    <a href="#" class="btn btn-light"><i class="fab fa-facebook"></i> Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learn area-->
+    <section class="bg-dark py-5" id="learn">
+        <div class="container">
+            <div class="row align-items-center justify-content-between text-center text-md-start text-light">
+                <div class="col-md">
+                    <h2>Master ReactJS, NodeJS, ExpressJS,
+                        MongoDB, and Nextjs
+                    </h2>
+                    <p class="lead"> Become a full-stack developer with our comprehensive courses
+                        on ReactS, NodejS, Express/S, MongoDB, and Nextjs.
+                    </p>
+                    <p class="mb-8">Learn to build responsive front-end applications with ReactJS, opimize your
+                        development with Next,js, create powerful back-end services using NodeS
+                        and ExpressJS, and efficiently manage databases with MongoDB. Our hands-
+                        on courses offer real-world projects and expert guidance to help you master
+                        modern wetb development technologies.
+                    </p>
+                    <a href="#" class="btn btn-light"><i class="bi bi-chevron-right my-2"></i> Read More</a>
+                </div>
+                <div class="col-md">
+                    <img src="images/react1.png" alt="" class="img-fluid ml-5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Questions  Accordion  Section-->
+    <section class="py-5 text" id="question">
+        <div class="container">
+            <h2 class="text-center">Frequently Ask Questions</h2>
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item">
+                    <h2class="accordion-header"id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            What is sthe Durataion of this Course?
+                        </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">
+                                The course is designed to be completed over a span of 7 ninths, with a commitment of
+                                approximately 5-7 hours per week. Each week includes video
+                                Lectures, reading materials, and assignments that help reinforce the concepts learned.
+                                While the course is self-paced, we encourage participants to stay
+                                on track with the weekly schedule to maximize their learning experience.
+
+                            </div>
+                        </div>
+                </div>
+                <div class="accordion-item">
+                    <h2class="accordion-header"id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            What will be able to build?
+                        </button>
+                        </h2>
+                        <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">
+                                By the end of the course, you will have the skills to build several web applications.
+                                Examples include a ""personal portfolio website* that showcases your
+                                projects and skills, a "dynamic e-commerce platform** with user authentication and
+                                payment integration, and a *"real-time chat application"" using
+                                WebSockets. Additionally. you will learn to create a "task management tool* similar to
+                                Trello, using React/S for the front end, Node!S and ExpressJS for
+                                the backend, and MongoDB as the database. You may also build small applications that
+                                integrate with third-party APls, such as a "weather dashboard"*
+                                that fetches real-time data from a weather API. The final project will be a
+                                comprehensive application that incorporates all these skills, serving as a
+                                capstone to demonstrate your proficiency and creativity, providing you with a portfolio
+                                piece to show potential employers or clients.
+
+                            </div>
+                        </div>
+                </div>
+                <div class="accordion-item">
+                    <h2class="accordion-header" id="flush-headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseThree" aria-expanded="false"
+                            aria-controls="flush-collapseThree">
+                            Is there Certificate after the Training?
+                        </button>
+                        </h2>
+                        <div id="flush-collapseThree" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">
+                                Yes, upon successfully completing the course and all of its assessments, you will
+                                receive a certificate of completion. This certificate is a great way to
+                                showcase your newly akquiredskils on your resume, Linkedin profile, or personal website.
+                                It is important to note that the certificate is not an official
+                                accreditation but serves as recognition of your hard work and dedication in completing
+                                the course.
+
+                            </div>
+                        </div>
+                        <!-- 4 -->
+                        <div class="accordion-item">
+                            <h2class="accordion-header" id="flush-headingfour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapsefour" aria-expanded="false"
+                                    aria-controls="flush-collapsefour">
+                                    What Prerequisites do I need for this Course?
+                                </button>
+                                </h2>
+                                <div id="flush-collapsefour" class="accordion-collapse collapse"
+                                    aria-labelledby="flush-headingfour" data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">
+                                        This course is designed for beginners, so no prior programming experience is
+                                        required. However, a basic understanding of how to use a computer and navigate
+                                        the internet is helpful. We also recommend having a good grasp of
+                                        problem-solving skills and logical thinking, All necessary software tools and
+                                        resources will be provided, and you will be guided step-by-step through the
+                                        setup and use of each one.
+                                    </div>
+                                </div>
+                        </div>
+                        <!-- 5 -->
+                        <div class="accordion-item">
+                            <h2class="accordion-header" id="flush-headingfive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapsefive" aria-expanded="false"
+                                    aria-controls="flush-collapsefive">
+                                    What kind of support will receive during the course?
+                                </button>
+                                </h2>
+                                <div id="flush-collapsefive" class="accordion-collapse collapse"
+                                    aria-labelledby="flush-headingfive" data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">
+                                        Throughout the course, you will have access to a range of support options. These
+                                        include a dedicated course forum where you can ask questions and get help from
+                                        instructors and fellow students, weekly live Q8A sessions with the course
+                                        instructor, and 24/7 access to all course materials. If you encounter any
+                                        technical issues or have questions about the course content, our support team is
+                                        available to assist you via email or chat.
+                                    </div>
+                                </div>
+                        </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- intructor section -->
+    <section class="py-5 bg-primary " id="instructors">
+        <div class="container">
+            <h2 class="text-center text-light "> Our Instructors</h2>
+            <p class="lead text-light text-center">Our instructors are 5 Star rated intructor with over 5+ years working
+                as dedicated web developers in the inddustry</p>
+            <div class="row text-center g-3">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light">
+
+                        <div class="card-body">
+                            <img src="images/godw (1).jpg" alt="" class="rounded-circle img-fluid mb-3">
+
+                            <h3 class="cardtitle">David Ov Onos</h3>
+                            <p class="card-text"> David is a seasoned full-stack
+                                developer and mentor,
+                                specializing in building scalable
+                                web applications and teaching
+                            </p>
+                            <i class="fab fa-twitter text-dark mx-1"></i>
+                            <i class="fab fa-facebook text-dark mx-1"></i>
+                            <i class="fab fa-linkedin text-dark mx-1"></i>
+                            <i class="fab fa-instagram text-dark mx-1"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light">
+
+                        <div class="card-body">
+                            <img src="images/helen.jpg" alt="" class="rounded-circle img-fluid mb-3">
+
+                            <h3 class="cardtitle">Helen Paul</h3>
+                            <p class="card-text"> An expert in user experience
+                                design, Helen has over 10 years
+                                of experience working with top
+                                global brands.
+
+                            </p>
+                            <i class="fab fa-twitter text-dark mx-1"></i>
+                            <i class="fab fa-facebook text-dark mx-1"></i>
+                            <i class="fab fa-linkedin text-dark mx-1"></i>
+                            <i class="fab fa-instagram text-dark mx-1"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light">
+
+                        <div class="card-body">
+                            <img src="images/cap2.jpg" alt="" class="rounded-circle img-fluid mb-3">
+
+                            <h3 class="cardtitle">Mark Philip</h3>
+                            <p class="card-text">A full-stack developer with a
+                                passion for teaching, Mark
+                                specializes in JavaScript
+                                frameworks and backend
+
+                            </p>
+                            <i class="fab fa-twitter text-dark mx-1"></i>
+                            <i class="fab fa-facebook text-dark mx-1"></i>
+                            <i class="fab fa-linkedin text-dark mx-1"></i>
+                            <i class="fab fa-instagram text-dark mx-1"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light">
+
+                        <div class="card-body">
+                            <img src="images/james.png" alt="" class="rounded-circle img-fluid mb-3 bg-secondary">
+
+                            <h3 class="cardtitle">James Brown</h3>
+                            <p class="card-text"> James is a data scientist with
+                                extensive knowledge in
+                                machine learning, Al, and big data technologies
+
+                            </p>
+                            <i class="fab fa-twitter text-dark mx-1"></i>
+                            <i class="fab fa-facebook text-dark mx-1"></i>
+                            <i class="fab fa-linkedin text-dark mx-1"></i>
+                            <i class="fab fa-instagram text-dark mx-1"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact area-->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md">
+                    <h2 class="text-center">
+                        Contact Info
+                    </h2>
+                    <ul class="list-group list-group-flush lead">
+                        <li class="list-group-item"><span class="fw-bold">Main Location:</span> ikeja, Lagos</li>
+                        <li class="list-group-item"> <span class="fw-bold">Enrollment Phone:</span> enrollmant@gmail.com
+                        </li>
+                        <li class="list-group-item"> <span class="fw-bold">Student Phone:</span> 08054532216</li>
+                        <li class="list-group-item"> <span class="fw-bold">Student Email:</span> student@gmail.com</li>
+                    </ul>
+                </div>
+
+                <div class="col-md text-center">
+                    <img src="images/cont247bb.jpg" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-dark position-relative">
+        <div class="comtainer text-center text-light">
+            <p class="lead">
+                Copyright © 2024 Fullstack Bootcamp
+            </p>
+            <a href="#" class="position-fixed bottom-0 end-0 p-5">
+                <i class="bi bi-arrow-up-circle h1"></i>
+                <i class="fa fa-arrow-circle-up h2"></i>
+            </a>
+
+        </div>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+/* oncec linked it work perfectly
+.navbar-nav a{
+    color:rgb(223, 100, 18);
+}
+*/
+body::before{
+    display: block;
+    content: '';
+    height: 70px;
+}
+
+@media(min-width:768px){
+    .news-input{
+        width:50%;
+    }
+}
+
+#boxes .card{
+    min-height:260px;
+    }
+#learn img{
+    height:500px;
+}
+#instructor img{
+   width:40%;
+}
